@@ -2,7 +2,8 @@
 Effective Date: Mar 31st, 2020 
 App Name: m-Kirana
 
-## THE AGREEMENT: The use of this Mobile App and services on this app provided by m-Kirana (hereinafter referred to as “Company”) are subject to the following Terms & Conditions (hereinafter the “Agreement”), all parts and sub-parts of which are specifically incorporated by reference here. This Agreement shall govern the use of all pages on this website (hereinafter collectively referred to as “Website”) and any services provided by or on this Website (“Services”).
+## THE AGREEMENT: 
+The use of this Mobile App and services on this app provided by m-Kirana (hereinafter referred to as “Company”) are subject to the following Terms & Conditions (hereinafter the “Agreement”), all parts and sub-parts of which are specifically incorporated by reference here. This Agreement shall govern the use of all pages on this website (hereinafter collectively referred to as “Website”) and any services provided by or on this Website (“Services”).
 DEFINITIONS The parties referred to in this Agreement shall be defined as follows:
 a) Company, Us, We: The Company, as the creator, operator, and publisher of the Website, makes the Website, and certain Services on it, available to users. m-Kirana, Company, Us, We, Our, Ours and other first-person pronouns will refer to the Company, as well as all employees and affiliates of the Company.
 
