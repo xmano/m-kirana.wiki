@@ -1,1 +1,1 @@
-m-Kirana. Happiness home delivered.
+m-Kirana. Terms v1.1 effective 31 Mar, 2020.
